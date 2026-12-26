@@ -5,9 +5,11 @@ public class GameLoop : MonoBehaviour
 {
 
     private List<ISystem> _systems = new List<ISystem>();
+    private World _world;
 
     private void Awake()
     {
+        _world = new World();
         _systems.Add(new TestSystem());
     }
 
