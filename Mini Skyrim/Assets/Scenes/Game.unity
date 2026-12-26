@@ -560,6 +560,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 450ee9f30e499174991b4099e33215d9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GameLoop
+  _config: {fileID: 11400000, guid: 26a55986ceeeb5b4687a00b5587e3b0f, type: 2}
 --- !u!4 &1060933975
 Transform:
   m_ObjectHideFlags: 0

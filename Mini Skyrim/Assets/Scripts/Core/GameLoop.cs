@@ -6,11 +6,11 @@ public class GameLoop : MonoBehaviour
 
     private List<ISystem> _systems = new List<ISystem>();
     private World _world;
+    [SerializeField] private GameConfig _config;
 
     private void Awake()
     {
-        _world = new World();
-        _systems.Add(new TestSystem());
+        _world = new World();     
     }
 
     private void Update()
