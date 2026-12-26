@@ -12,3 +12,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 95689d64573ce194f8e77e7fc7393704, type: 3}
   m_Name: GameConfig
   m_EditorClassIdentifier: Assembly-CSharp::GameConfig
+  _walkSpeed: 5
+  _jumpForce: 5
+  _mouseSensitivity: 0.1
