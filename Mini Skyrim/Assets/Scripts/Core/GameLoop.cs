@@ -1,10 +1,10 @@
-using UnityEngine;
 using System.Collections.Generic;
+using UnityEngine;
 
 public class GameLoop : MonoBehaviour
 {
-
     private List<ISystem> _systems = new List<ISystem>();
+    private List<IFixedSystem> _fixedSystems = new List<IFixedSystem>();
     private World _world;
     [SerializeField] private GameConfig _config;
 
@@ -22,5 +22,11 @@ public class GameLoop : MonoBehaviour
         }
     }
 
-
+    private void FixedUpdate()
+    {
+        foreach (IFixedSystem fixedSystem in _fixedSystems)
+        {
+            fixedSystem.FixedTick(Time.fixedDeltaTime);
+        }
+    }
 }

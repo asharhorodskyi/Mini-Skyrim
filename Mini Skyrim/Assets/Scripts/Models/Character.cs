@@ -8,5 +8,4 @@ public class Character
     public Vector3 Velocity { get; set; }
     public float VerticalVelocity { get; set; }
     public bool IsGrounded { get; set; }
-
 }
