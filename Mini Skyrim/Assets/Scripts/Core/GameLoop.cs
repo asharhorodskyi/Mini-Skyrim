@@ -11,7 +11,7 @@ public class GameLoop : MonoBehaviour
     private void Awake()
     {
         _world = new World();
-        _systems.Add(new PlayerMovementSystem());
+        _systems.Add(new PlayerMovementSystem(_world, _config));
     }
 
     private void Update()
